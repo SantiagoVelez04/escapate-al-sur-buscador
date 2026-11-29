@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #fffcf3;
+  font-family: "Montserrat", sans-serif;
+}
+
+a {
+  text-decoration: none
+}
+
+/* Header */
+
+header {
+  background-color: #4C7018E6;
+  font-size: 15px;
+  display: flex;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  align-items: center;
+  padding: 0 0 15px 0px;
+  justify-content: space-evenly;
+}
+
+header img {
+  height: 90px;
+  width: 180px;
+  margin-top: 10px;
+}
+
+header a {
+  color: white;
+  align-items: center;
+  gap: 5px;
+}
+
+header a:hover {
+  color: #333;
+  transition: 0.5s;
+
+}
+
+/* Buscador */
+
+.buscador form {
+  display: flex;
+  align-items: center;
+}
+
+.buscador input[type="text"] {
+  width: 800px;
+  height: 35px;
+  padding: 0 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+  outline: none;
+}
+
+.buscador button {
+  height: 35px;
+  padding: 0 15px;
+  background-color: #333;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Main */
+
+main img {
+  width: 100%;
+  height: auto;
+  display: block;
+
+}
+
+.nosotros {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  margin: 5% 10%;
+}
+
+.nosotros img {
+  max-width: 400px;
+  height: auto;
+  border-radius: 15px;
+}
+
+/* Footer */
+
+footer {
+  background-color: #4C7018;
+  color: black;
+  font: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+
+
+.footer_logo img {
+  height: 180px;
+  width: 340px;
+}
+
+.navegacion a{
+  color: black;
+  font: 18px;
+  text-decoration: none;
+}
+
+.comunicacion img {
+  width: 30px;
+  height: 30px;
+
+}
