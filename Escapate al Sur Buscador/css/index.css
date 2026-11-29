@@ -20,22 +20,26 @@ header {
   font-size: 15px;
   display: flex;
   position: fixed;
+  flex-wrap: wrap;
   top: 0;
   left: 0;
   width: 100%;
   align-items: center;
-  padding: 0 0 15px 0px;
-  justify-content: space-evenly;
+  justify-content: space-between;
+  padding: 10px 20px;
+  gap: 15px;
+  z-index: 1000;
 }
 
 header img {
-  height: 90px;
-  width: 180px;
+  height: 80px;
+  width: auto;
   margin-top: 10px;
 }
 
 header a {
   color: white;
+  display: flex;
   align-items: center;
   gap: 5px;
 }
@@ -48,17 +52,23 @@ header a:hover {
 
 /* Buscador */
 
+.buscador{
+  flex: 1; 
+  max-width: 600px; 
+  min-width: 200px;
+}
+
 .buscador form {
   display: flex;
   align-items: center;
 }
 
 .buscador input[type="text"] {
-  width: 800px;
+  width: 100%;
   height: 35px;
   padding: 0 10px;
   border: 1px solid #ccc;
-  border-radius: 5px;
+  border-radius: 5px 0 0 5px;
   font-size: 14px;
   outline: none;
 }
@@ -72,6 +82,8 @@ header a:hover {
   border-radius: 5px;
   cursor: pointer;
 }
+
+
 
 /* Main */
 
@@ -101,8 +113,9 @@ main img {
 footer {
   background-color: #4C7018;
   color: black;
-  font: 25px;
+  font-size: 15px;
   display: flex;
+  flex-wrap: wrap; 
   justify-content: space-between;
   align-items: flex-start;
   gap: 2rem;
@@ -118,7 +131,7 @@ footer {
 
 .navegacion a{
   color: black;
-  font: 18px;
+  font-size:  15px;
   text-decoration: none;
 }
 
